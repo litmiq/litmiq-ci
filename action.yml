@@ -3,7 +3,7 @@ description: 'Run a Litmiq regression suite with your own provider keys and fail
 author: 'Litmiq'
 branding:
   icon: 'check-circle'
-  color: 'purple'
+  color: 'green'
 inputs:
   suite:
     description: 'Path to a Litmiq suite JSON (litmiq-suite/1).'
